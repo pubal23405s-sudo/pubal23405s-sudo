@@ -22,7 +22,7 @@
 💬 Ask me about for any help
 
 📫 How to reach me:  
-Mail me at "pubal23405s@gmail.com" 
+Mail me at "pubalmandal2005@gmail.com" 
 [![](https://visitcount.itsvg.in/api?id=alamimran613&icon=1&color=4)](https://visitcount.itsvg.in)
 
 
